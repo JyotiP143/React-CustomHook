@@ -1,0 +1,68 @@
+/* Whole page centered */
+.app-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6;
+  font-family: Arial, sans-serif;
+}
+
+/* Counter Card */
+.counter-card {
+  background: white;
+  padding: 25px 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 300px;
+}
+
+.title {
+  margin-bottom: 15px;
+  font-size: 24px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Count Number */
+.count-display {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #4f46e5;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+.btn-inc {
+  background-color: #4ade80;
+  color: white;
+}
+
+.btn-dec {
+  background-color: #f87171;
+  color: white;
+}
+
+.btn-reset {
+  background-color: #60a5fa;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
